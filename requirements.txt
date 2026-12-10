@@ -6,3 +6,4 @@ reportlab
 pillow
 jupyter
 nbformat
+pytest
